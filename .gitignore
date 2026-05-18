@@ -1,0 +1,9 @@
+node_modules/
+app/node_modules/
+web/node_modules/
+app/dist/
+web/dist/
+.vite/
+*.tsbuildinfo
+.env
+.DS_Store
